@@ -108,7 +108,7 @@ read -r COMMIT COMMIT_DATE < <(
 )
 [[ -n "$COMMIT" ]] || die "could not resolve ${UPSTREAM_REPO}@${UPSTREAM_REF}"
 
-SHORT_COMMIT="${COMMIT:0:12}"
+SHORT_COMMIT="${COMMIT:0:7}"
 ASSET_NAME="svt-av1-hdr-${SHORT_COMMIT}.tar.gz"
 TARBALL_ROOT="svt-av1-hdr-${SHORT_COMMIT}"
 URL="https://github.com/${RELEASE_REPO}/releases/download/${RELEASE_TAG}/${ASSET_NAME}"
